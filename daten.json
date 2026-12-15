@@ -1,0 +1,151 @@
+{
+ "firma": "van den Hooven Rohrleitungsbau",
+ "firma_genitiv": "von van den Hooven Rohrleitungsbau",
+ "stelle": "Rohrleitungsbauer (m/w/d) im erdverlegten Rohrleitungsbau",
+ "ort": "Straubenhardt",
+ "plz": "75334",
+ "branche": "strassen_tiefbau",
+ "stelle_id": 1547,
+ "farbe_primary": "#2B2F31",
+ "farbe_secondary": "#FBCA01",
+ "region_badge": "Straubenhardt & Umgebung",
+ "benefit_top": "Kurzer Freitag & keine Montage mit Übernachtung",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Kurzer Freitag",
+  "Keine Montageeinsätze mit Übernachtung",
+  "Urlaubsgeld, Weihnachtsgeld & Jahresprämie",
+  "Vermögenswirksame Leistungen & Kita-Zuschuss",
+  "Kostenübernahme für den Anhängerführerschein",
+  "Interne Karrierechancen & Hilfe bei der Wohnungssuche",
+  "Neubau- und Instandsetzungsprojekte in einem dynamischen Unternehmen mit jungem Team",
+  "Flache Hierarchien, Getränke-Flatrate & Betriebsausflüge"
+ ],
+ "aufgaben": [
+  "Du bist als Monteur mit deinem Team auf unseren Baustellen rund um den Enzkreis unterwegs",
+  "Du verlegst und montierst Rohrleitungen, Formstücke und Armaturen nach Plänen und Vorgaben",
+  "Du montierst, schweißt und wartest Rohrleitungen verschiedener Materialien, stellst Rohrverbindungen und Anschlüsse her und reparierst bestehende Leitungen",
+  "Du wirkst bei Dichtheits- und Druckprüfungen mit",
+  "Du stimmst die Arbeiten mit dem Baustellenteam ab und beachtest die geltenden Arbeitsschutzvorgaben"
+ ],
+ "anforderung": "Du hast eine Ausbildung im Rohrleitungsbau oder in einem verwandten Beruf, etwa im Tiefbau, oder vergleichbare praktische Erfahrung. Du hast handwerkliches Geschick, arbeitest sorgfältig, bist zuverlässig, hast Freude an der Zusammenarbeit im Baustellenteam und den Führerschein Klasse B.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Rohrleitungsbau",
+   "icon": "🔧",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Tiefbau / verwandter Beruf",
+   "icon": "🚧",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Praxiserfahrung ohne Ausbildung",
+   "icon": "💪",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Praxis",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Praxis",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Praxis",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1981",
+    "label": "gegründet"
+   }
+  ],
+  "text": "van den Hooven Rohrleitungsbau aus Straubenhardt baut und erhält Infrastruktur im erdverlegten Rohrleitungsbau. Das junge Team arbeitet an Neubau- und Instandsetzungsprojekten auf Baustellen rund um den Enzkreis."
+ },
+ "kunde_tab": "143 van den Hooven",
+ "quelle": "https://vdh-rohrleitungsbau.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/team-fuhrpark.jpg",
+ "bilder": [
+  "img/team-grossrohr-verbau.jpg",
+  "img/schacht-montage.jpg",
+  "img/wasserleitung-graben.jpg",
+  "img/rohr-am-haken.jpg",
+  "img/armaturen-schacht.jpg",
+  "img/leitung-graben-lang.jpg",
+  "img/armaturen-kasten.jpg",
+  "img/bagger-rohr.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Straubenhardt (75334)"
+ },
+ "meta_geo": [
+  "Robert-Bosch-Str. 24, 75334 Straubenhardt"
+ ]
+}
