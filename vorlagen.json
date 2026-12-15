@@ -1,0 +1,35 @@
+{
+ "firma": "van den Hooven",
+ "p": "#2B2F31",
+ "ort": "Straubenhardt",
+ "umg": "Straubenhardt · Pforzheim · Ettlingen",
+ "zentrum": [
+  48.8478603,
+  8.5187591
+ ],
+ "logo": "logo-hd.png",
+ "stelle": "Rohrleitungsbauer (m/w/d)",
+ "quote": "Du übernimmst echte Verantwortung für den Bau und die Instandhaltung unserer Infrastruktur.",
+ "q_photo": [
+  "img/foto-hd-team-fuhrpark.jpg",
+  "50% 45%"
+ ],
+ "gruende": [
+  [
+   "Kurzer",
+   "Freitag"
+  ],
+  [
+   "Keine Montage",
+   "mit Übernachtung"
+  ],
+  [
+   "Urlaubs- &",
+   "Weihnachtsgeld"
+  ]
+ ],
+ "g_photo": [
+  "img/foto-hd-wasserleitung-graben.jpg",
+  "50% 40%"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "V04-collage",
+ "logo": "logo-weiss.jpg",
+ "fotos": [
+  "img/foto-hd-team-grossrohr-verbau.jpg",
+  "img/foto-hd-armaturen-kasten.jpg",
+  "img/foto-hd-bagger-rohr.jpg"
+ ],
+ "fokus": [
+  [
+   0.5,
+   0.45
+  ],
+  [
+   0.5,
+   0.5
+  ],
+  [
+   0.5,
+   0.5
+  ]
+ ],
+ "primary": "#2B2F31",
+ "ink": "#1B1B1B",
+ "headline": [
+  "Rohrleitungs-",
+  "bauer (m/w/d)"
+ ],
+ "headline_zusatz": "im erdverlegten\nRohrleitungsbau",
+ "ort": "Straubenhardt · Pforzheim · Ettlingen",
+ "cta": [
+  "Jetzt unverbindliches",
+  "Job-Angebot erhalten –",
+  "mit 1 Klick!"
+ ]
+}
