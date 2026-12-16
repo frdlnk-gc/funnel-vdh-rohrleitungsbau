@@ -8,13 +8,13 @@
    "Rohrleitungsbauer (m/w/d)"
   ],
   "name": "V03-checkliste",
-  "foto": "img/foto-hd-rohr-am-haken.jpg",
+  "foto": "img/portal/stelle-01.jpg",
   "panel": "bottom",
   "panel_hoehe": 0.58,
   "panel_bg": "#FFFFFF",
   "fokus": [
    0.5,
-   0.45
+   0.5
   ],
   "checkliste": [
    "Kurzer Freitag",
